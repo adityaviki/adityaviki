@@ -12,5 +12,3 @@ Senior full-stack engineer with 6 years of building production web platforms in 
 **Other AI projects:** [ClauseGuard](https://github.com/adityaviki/ClauseGuard) (multi-agent contract review) · [SentinelOps](https://github.com/adityaviki/SentinelOps) (incident response agent) · [karyo](https://github.com/adityaviki/karyo) (CLI coding agent)
 
 **Open source:** [mlpack: class probabilities for AdaBoost](https://github.com/mlpack/mlpack/pull/2050) · [ScanCode Toolkit: relative paths in CSV output](https://github.com/aboutcode-org/scancode-toolkit/pull/1722)
-
-**Open to** full-time and contract roles, remote or in India · [adityaviki.com](https://adityaviki.com) · [LinkedIn](https://www.linkedin.com/in/adityaviki)
